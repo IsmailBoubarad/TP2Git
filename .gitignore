@@ -1,0 +1,11 @@
+## Visual Studio
+.vs/
+*.suo
+*.user
+
+## Build
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+*.exe
